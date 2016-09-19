@@ -8,16 +8,10 @@
 "OnlyPath" - по умолчанию - функция возвращает только путь к БД (E:\BASE\POSBASE\FT_5_TRADE\)
 "HostAndPath" - функция возвращает хост и путь к БД (localhost:E:\BASE\POSBASE\FT_5_TRADE\)
 
-Пример использования:
+Примеры использования
 
-по умолчанию
+по умолчанию: `cPath = GetPathDBFrontol5(); // возвращает: E:\BASE\POSBASE\FT_5_TRADE\`
 
-`cPath = GetPathDBFrontol5(); // возвращает: E:\BASE\POSBASE\FT_5_TRADE\`
+с аргументом "OnlyPath": `cPath = GetPathDBFrontol5("OnlyPath"); // возвращает: E:\BASE\POSBASE\FT_5_TRADE\`
 
-с аргументом "OnlyPath"
-
-`cPath = GetPathDBFrontol5("OnlyPath"); // возвращает: E:\BASE\POSBASE\FT_5_TRADE\`
-
-с аргументом "HostAndPath"
-
-`cPath = GetPathDBFrontol5("HostAndPath"); // возвращает: localhost:E:\BASE\POSBASE\FT_5_TRADE\`
+с аргументом "HostAndPath": `cPath = GetPathDBFrontol5("HostAndPath"); // возвращает: localhost:E:\BASE\POSBASE\FT_5_TRADE\`
