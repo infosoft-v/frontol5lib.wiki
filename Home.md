@@ -3,16 +3,15 @@
 ### функция GetPathDBFrontol5(cPathVariant) - получить путь к БД Frontol5
 параметры:
 **cPathVariant** - строковой литерал со значением:
-* "OnlyPath" - по умолчанию - функция возвращает только путь к БД (пример - E:\BASE\POSBASE\FT_5_TRADE\)
-* "HostAndPath" - функция возвращает хост и путь к БД (пример - localhost:E:\BASE\POSBASE\FT_5_TRADE\)
+* "_OnlyPath_" - по умолчанию - функция возвращает только путь к БД (пример - E:\BASE\POSBASE\FT_5_TRADE\)
+* "_HostAndPath_" - функция возвращает хост и путь к БД (пример - localhost:E:\BASE\POSBASE\FT_5_TRADE\)
 
 возвращает строку, содержащую путь к БД Frontol или пустую строку, в случае ошибки
 
 Примеры использования:
-
 * по умолчанию: `cPath = GetPathDBFrontol5(); // возвращает: E:\BASE\POSBASE\FT_5_TRADE\`
-* с аргументом "OnlyPath": `cPath = GetPathDBFrontol5("OnlyPath"); // возвращает: E:\BASE\POSBASE\FT_5_TRADE\`
-* с аргументом "HostAndPath": `cPath = GetPathDBFrontol5("HostAndPath"); // возвращает: localhost:E:\BASE\POSBASE\FT_5_TRADE\`
+* с аргументом "_OnlyPath_": `cPath = GetPathDBFrontol5("OnlyPath"); // возвращает: E:\BASE\POSBASE\FT_5_TRADE\`
+* с аргументом "_HostAndPath_": `cPath = GetPathDBFrontol5("HostAndPath"); // возвращает: localhost:E:\BASE\POSBASE\FT_5_TRADE\`
 
 ### функция getEAN13(anyCode, cPrefix) - получить код EAN-13 с контрольным символом
 параметры:
@@ -47,6 +46,7 @@ function init() {
 }
 ```
 
+функции входящие в расширение:
 * `padr(cPadChar,nCount)` - дополнить строку заданными символами **cPadChar** справа в количестве **nCount**
 * `padl(cPadChar,nCount)` - дополнить строку заданными символами **cPadChar** слева в количестве **nCount**
 * `trimRight()` - убрать все пробелы в конце строки (справа)
