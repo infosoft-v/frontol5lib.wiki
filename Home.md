@@ -37,15 +37,19 @@
 
 для инициализации расширения строковых функций, в методе `init()` скрипта Frontol 5 вызовите функцию `initStringLib()`
 
-`function init() {`
-	`frontol.addEventListener("addPosition", "afterAddPosition", false);`
-        `// подключение расширения строковых функций`
-	`initStringLib();`
-`}`
+```js
+function init() {
+    // подключение обработчиков событий:
+    frontol.addEventListener("addPosition", "afterAddPosition", false);
 
-* **padr(cPadChar,nCount)** - дополнить строку заданными символами справа
-* **padl(cPadChar,nCount)** - дополнить строку заданными символами слева
-* **trimRight()** - убрать все пробелы в конце строки (справа)
-* **trimLeft()** - убрать все пробелы в начале строки (слева)
-* **trimAll()** - убрать все пробелы в начале и конце строки
+    //подключение расширения строковых функций
+    initStringLib();
+}
+```
+
+* `padr(cPadChar,nCount)` - дополнить строку заданными символами **cPadChar** справа в количестве **nCount**
+* `padl(cPadChar,nCount)` - дополнить строку заданными символами **cPadChar** слева в количестве **nCount**
+* `trimRight()` - убрать все пробелы в конце строки (справа)
+* `trimLeft()` - убрать все пробелы в начале строки (слева)
+* `trimAll()` - убрать все пробелы в начале и конце строки
  
