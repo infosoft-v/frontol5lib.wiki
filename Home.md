@@ -107,7 +107,7 @@ frontol.actions.ShowMessage("глубина цвета " + myPicture .nDepthColo
 
 ``` js
     userValueRemove("nGroupCode");
-    nGroupCode = 2;
+    var nGroupCode = 2;
     userValueSet("nGroupCode",nGroupCode);
     var nCode = userValueAsNumber("nGroupCode");
 ```
