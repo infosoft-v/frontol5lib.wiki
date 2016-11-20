@@ -89,7 +89,7 @@ var bExists = FileExists(cPath); // вернёт false, если файл не �
 пример использования:
 ``` js
 var myPicture = new propertyBMPfile("d:\\picture\\0.bmp"); 
-AO.ShowMessage("глубина цвета " + myPicture .nDepthColor+"\n" +
-               "ширина растра " + myPicture.nWidth+"\n" +
-               "высота растра " + myPicture.nHeigth);
+frontol.actions.ShowMessage("глубина цвета " + myPicture .nDepthColor+"\n" +
+                            "ширина растра " + myPicture.nWidth+"\n" +
+                            "высота растра " + myPicture.nHeigth);
 ```
